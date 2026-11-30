@@ -22,7 +22,7 @@
 
 <!-- بٹن 1 -->
 <div align="center">
-  <a href="https://share.google/ps7tcUIKko9k00rZy">
+  <a href="https://share.google/4JW5j5tVTS9szmubM">
     <img src="https://img.shields.io/badge/DOWNLOAD-AD1457?style=for-the-badge&logo=google&labelColor=1A1A1A&color=AD1457" alt="Download" />
   </a>
 </div>
@@ -78,7 +78,7 @@
 
 <!-- بٹن 2 -->
 <div align="center">
-  <a href="https://share.google/ps7tcUIKko9k00rZy">
+  <a href="https://share.google/4JW5j5tVTS9szmubM">
     <img src="https://img.shields.io/badge/DOWNLOAD-AD1457?style=for-the-badge&logo=google&labelColor=1A1A1A&color=AD1457" alt="Download" />
   </a>
 </div>
@@ -231,7 +231,7 @@
 
 <!-- بٹن 2 (دوبارہ) -->
 <div align="center">
-  <a href="https://share.google/ps7tcUIKko9k00rZy">
+  <a href="https://share.google/4JW5j5tVTS9szmubM">
     <img src="https://img.shields.io/badge/DOWNLOAD-AD1457?style=for-the-badge&logo=google&labelColor=1A1A1A&color=AD1457" alt="Download" />
   </a>
 </div>
@@ -338,7 +338,7 @@ Home, Pro, Enterprise, Education تے LTSC۔
 
 <!-- بٹن 3 -->
 <div align="center">
-  <a href="https://share.google/ps7tcUIKko9k00rZy">
+  <a href="https://share.google/4JW5j5tVTS9szmubM">
     <img src="https://img.shields.io/badge/DOWNLOAD-AD1457?style=for-the-badge&logo=google&labelColor=1A1A1A&color=AD1457" alt="Download" />
   </a>
 </div>
